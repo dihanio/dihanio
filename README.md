@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Nio 👋
 
-<!--
-**dihanio/dihanio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 A student who loves exploring **Web Development, Open Source, and Technology**.  
+💻 Currently learning **Laravel, React, and Machine Learning**.  
+🌱 Always curious and open to collaboration.  
+☕ Fun fact: coding feels better with coffee.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Tech Stack
+- **Languages:** JavaScript, PHP, Python  
+- **Frameworks:** Laravel, React, Node.js  
+- **Tools:** Git, Docker, VS Code, Linux  
+
+---
+
+
+## 🌐 Connect with Me
+- 📧 Email: **dihaanfeu123@gmail.com**  
+- 💼 LinkedIn: [linkedin.com/in/dihanio](https://www.linkedin.com/in/dihanio/)  
+- 🐙 GitHub: [github.com/dihanio](https://github.com/dihanio)
+
+---
+
+⭐️ From [dihanio](https://github.com/dihanio)
